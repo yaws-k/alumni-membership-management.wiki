@@ -1,1 +1,25 @@
-Welcome to the alumni-membership-management wiki!
+# Alumni Membership managementの使い方
+
+## 一般メンバー
+
+通常のメンバーは自分の情報の管理が可能です。
+
+[一般メンバー向け機能説明](./normal_user/manual.md)
+
+## 世話役
+
+世話役は、自分の情報の他、同年次メンバーの情報が閲覧・編集可能です。また、同年次の新規メンバーを登録することもできます。
+
+[世話役向け機能説明](./lead/manual.md)
+
+## 幹事
+
+幹事はすべてのメンバー情報が閲覧・編集可能です。また、イベント、支払いの管理が可能です。
+
+[幹事向け機能説明](./board/manual.md)
+
+## 管理者
+
+管理者は各メンバーのRole設定、年次情報の編集が可能です。
+
+[管理者向け機能説明](./admin/manual.md)
