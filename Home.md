@@ -33,3 +33,9 @@
 システム管理者は各メンバーのRole設定、年次情報の編集が可能です。
 
 [システム管理者向け機能説明](admin)
+
+## Additional explanation
+
+Here are some additional explanation for developers. If you need more information than README, please check.
+
+[For developers](developers)
